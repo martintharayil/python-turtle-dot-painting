@@ -1,0 +1,34 @@
+import turtle as turtle_module
+import random
+
+turtle_module.colormode(255)
+tim=turtle_module.Turtle()
+tim.speed("fastest")
+tim.penup()
+tim.hideturtle()
+
+color_list=[(194, 160, 120), (72, 92, 125), (143, 86, 59), (216, 209, 122), (140, 160, 188), (183, 147, 162), (29, 33, 46), (175, 159, 43),
+(120, 73, 93), (56, 35, 26), (138, 174, 153),
+(61, 30, 39), (78, 115, 80), (138, 28, 19), (118, 29, 41), (182, 100, 86), (48, 59, 91), (173, 100, 116), (102, 119, 167),
+(34, 51, 45), (103, 155, 87), (213, 177, 191), (217, 180, 173), (66, 84, 27), (164, 207, 187), (179, 187, 212)]
+
+tim.setheading(225)
+tim.forward(250)
+tim.setheading(0)
+number_of_dots=100
+
+
+for dot_count in range (1,number_of_dots+1):
+    tim.dot(20,random.choice(color_list))
+    tim.forward(50)
+    if dot_count %10==0:
+        tim.setheading(90)
+        tim.forward(50)
+        tim.setheading(180)
+        tim.forward(500)
+        tim.setheading(0)
+
+
+
+screen=turtle_module.Screen()
+screen.exitonclick()
